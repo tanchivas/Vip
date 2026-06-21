@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Dành cho em</title>
+    <style>
+        body { display: flex; justify-content: center; align-items: center; height: 100vh; margin: 0; background-color: #fce4ec; font-family: sans-serif; }
+        #lock-screen { text-align: center; }
+        #content { display: none; }
+        .heart { font-size: 100px; color: #e91e63; cursor: pointer; }
+        input { padding: 10px; border-radius: 5px; border: 1px solid #ccc; }
+        button { padding: 10px 20px; background-color: #e91e63; color: white; border: none; border-radius: 5px; cursor: pointer; }
+    </style>
+</head>
+<body>
+
+    <div id="lock-screen">
+        <div class="heart">❤️</div>
+        <p>Nhập mật mã để mở khoá bí mật</p>
+        <input type="password" id="password" placeholder="Nhập mật khẩu...">
+        <button onclick="checkPassword()">Mở khoá</button>
+    </div>
+
+    <div id="content">
+        <img src="thanh-thao.jpg" alt="Thẻ VIP" style="max-width: 90%; border-radius: 15px; box-shadow: 0 0 20px rgba(0,0,0,0.3);">
+    </div>
+
+    <script>
+        function checkPassword() {
+            const pass = document.getElementById("password").value;
+            if (pass === "04062026") {
+                document.getElementById("lock-screen").style.display = "none";
+                document.getElementById("content").style.display = "block";
+            } else {
+                alert("Sai mật khẩu rồi người ơi!");
+            }
+        }
+    </script>
+</body>
+</html>
